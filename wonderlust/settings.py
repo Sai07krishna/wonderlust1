@@ -82,8 +82,8 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 WSGI_APPLICATION = 'wonderlust.wsgi.application'
 
 
-RAZORPAY_KEY_ID = "rzp_test_z4ppH1ha4xiSeZ"
-RAZORPAY_KEY_SECRET = "nxLziaoawHd5Te8RW1WuGFnb"
+RAZORPAY_KEY_ID = "use ur keys"
+RAZORPAY_KEY_SECRET = "use ur keys"
 
 
 
